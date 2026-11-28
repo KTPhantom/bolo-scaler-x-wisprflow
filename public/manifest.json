@@ -1,0 +1,10 @@
+{
+  "name": "Bolo",
+  "short_name": "Bolo",
+  "description": "Voice-first chat for India. Speak naturally, keep the text, carry the tone.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": []
+}

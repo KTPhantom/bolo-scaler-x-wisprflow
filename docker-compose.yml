@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  bolo:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: bolo-app
+    container_name: bolo
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+    # No secret keys required — app runs in v0 mode (browser Web Speech API).
+    # To enable vendor voices (Sarvam / ElevenLabs) copy .env.example → .env
+    # and set VITE_VOICE_TIER=v1 plus the relevant API keys, then rebuild.
